@@ -23,3 +23,7 @@ Start a new Claude Code session, then type `/wimts` followed by your request, or
 ### Credit
 
 The "other readings" step and the "what would prove it" check are adapted from Lauren Tan's ([@poteto](https://github.com/poteto)) `/reframe` and `/sharpen` skills in [pstack](https://github.com/cursor/plugins).
+
+## License
+
+MIT. See [LICENSE](LICENSE).

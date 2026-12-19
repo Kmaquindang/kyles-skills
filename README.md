@@ -1,6 +1,24 @@
 # Kyle's skills
 
-Skills for [Claude Code](https://claude.com/claude-code).
+Skills for [Claude Code](https://claude.com/claude-code) and any other tool that reads the [Agent Skills](https://agentskills.io/) format.
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| [wimts](wimts/SKILL.md) | WhatIMeantToSay: turns a messy, typed or dictated request into what an expert would do, then builds on "go". |
+
+## Install
+
+```bash
+git clone https://github.com/Kmaquindang/kyles-skills.git && cd kyles-skills && ./install.sh
+```
+
+This links every skill into `~/.claude/skills`. Run `git pull` later to get new and updated skills. To install one skill, run `./install.sh wimts`. For another tool, set `SKILLS_DIR` to its skills folder, for example `SKILLS_DIR=~/.codex/skills ./install.sh`.
+
+## Contributing
+
+Read [AGENTS.md](AGENTS.md) first. In short: one folder per skill with a `SKILL.md`, nothing private (this repo is public), and credit what you borrow.
 
 ## wimts: WhatIMeantToSay
 
@@ -12,7 +30,7 @@ Say what you want the messy way, typed or dictated, and get back what a subject-
 
 Example: `/wimts this site looks terrible the colors are trash and the cancel button looks like the book one`
 
-### Install
+### Install just this skill
 
 ```bash
 mkdir -p ~/.claude/skills/wimts && curl -fsSL https://raw.githubusercontent.com/Kmaquindang/kyles-skills/main/wimts/SKILL.md -o ~/.claude/skills/wimts/SKILL.md

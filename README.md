@@ -16,10 +16,6 @@ git clone https://github.com/Kmaquindang/kyles-skills.git && cd kyles-skills && 
 
 This links every skill into `~/.claude/skills`. Run `git pull` later to get new and updated skills. To install one skill, run `./install.sh wimts`. For another tool, set `SKILLS_DIR` to its skills folder, for example `SKILLS_DIR=~/.codex/skills ./install.sh`.
 
-## Contributing
-
-Read [AGENTS.md](AGENTS.md) first. In short: one folder per skill with a `SKILL.md`, nothing private (this repo is public), and credit what you borrow.
-
 ## wimts: WhatIMeantToSay
 
 Say what you want the messy way, typed or dictated, and get back what a subject-matter expert would actually do. WIMTS:
